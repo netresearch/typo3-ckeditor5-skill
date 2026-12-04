@@ -96,4 +96,4 @@ CKEditor 5 is a complete rewrite -- no compatibility layer. Migration requires f
 
 ---
 
-> **Contributing:** https://github.com/netresearch/typo3-ckeditor5-skill
+> **Contributing:** https://github.com/lufox-digital/typo3-ckeditor5-skill
