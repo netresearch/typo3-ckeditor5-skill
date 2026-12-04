@@ -20,7 +20,7 @@
         "netresearch/agent-typo3-ckeditor5": "self.version"
     },
     "support": {
-        "issues": "https://github.com/netresearch/typo3-ckeditor5-skill/issues",
-        "source": "https://github.com/netresearch/typo3-ckeditor5-skill"
+        "issues": "https://github.com/lufox-digital/typo3-ckeditor5-skill/issues",
+        "source": "https://github.com/lufox-digital/typo3-ckeditor5-skill"
     }
 }
